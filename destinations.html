@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations & Local Guides | Namma Kudla</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .destination-grid, .guide-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 30px; 
+            margin-bottom: 50px; 
+        }
+        .dest-card, .guide-card { 
+            background: var(--card-bg); 
+            border-radius: 12px; 
+            overflow: hidden; 
+            box-shadow: var(--shadow-shallow); 
+            text-align: center; 
+            padding-bottom: 20px; 
+            transition: transform 0.3s;
+        }
+        .dest-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-depth); }
+        .dest-card img { 
+            width: 100%; 
+            height: 200px; 
+            object-fit: cover; 
+        }
+        .dest-card h3 { 
+            color: var(--secondary-color); 
+            margin-top: 15px; 
+            padding: 0 10px;
+        }
+        .guide-card img { 
+            width: 120px; 
+            height: 120px; 
+            border-radius: 50%; 
+            object-fit: cover; 
+            margin: 20px auto 10px; 
+            border: 4px solid var(--primary-color); 
+            box-shadow: var(--shadow-shallow);
+        }
+        .guide-card h3 { 
+            color: var(--primary-color); 
+            margin-bottom: 5px; 
+        }
+        .guide-card p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <h1 class="logo">Namma Kudla </h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="destinations.html" class="active">Destinations</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+        </div>
+    </header>
+
+    <main class="container content-section">
+        <h2>🧭 Top Destinations in and around Kudla</h2>
+        <div class="destination-grid">
+            <article class="dest-card">
+                <img src="https://www.coastaldigest.com/images/stories/pictures/Jan2013/Jan13/panambur1.jpg" alt="Panambur Beach during the day">
+                <h3>Panambur Beach</h3>
+                <p>The city's largest beach, known for its pristine sands, water sports, and annual festivals.</p>
+                <a href="#" class="btn btn-primary">View Detailed Guide</a>
+            </article>
+            <article class="dest-card">
+                <img src="https://mangalurusmartcity.net/contents/6003574.01464301-565842.257791842.JPG" alt="Interior view of St. Aloysius Chapel frescoes">
+                <h3>St. Aloysius Chapel</h3>
+                <p>An architectural and artistic marvel, famous for the magnificent frescoes painted by Bro. Moscheni.</p>
+                <a href="#" class="btn btn-primary">Explore History</a>
+            </article>
+            <article class="dest-card">
+                <img src="https://afar.brightspotcdn.com/dims4/default/5a383db/2147483647/strip/false/crop/1600x800+0+0/resize/1486x743!/quality/90/?url=https%3A%2F%2Fk3-prod-afar-media.s3.us-west-2.amazonaws.com%2Fbrightspot%2F97%2F5d%2F9f60afae73be3ea330ae4314ddfb%2Foriginal-6b34a866e1b10cb295f3d70c0c22be30.jpg
+                " alt="Sultan Battery watchtower near the river">
+                <h3>Sultan Battery</h3>
+                <p>A historical watchtower from the era of Tipu Sultan, offering a serene viewpoint of the estuary.</p>
+                <a href="#" class="btn btn-primary">Find Location</a>
+            </article>
+            <article class="dest-card">
+                <img src="data:image/jpeg;base64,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
+                " alt="Tannirbhavi beach with trees and a small bridge">
+                <h3>Tannirbhavi Beach</h3>
+                <p>A quieter alternative to Panambur, perfect for peaceful evenings and breathtaking sunsets.</p>
+                <a href="#" class="btn btn-primary">Read More</a>
+            </article>
+        </div>
+        
+        <h2>👤 Meet Our Local Guides</h2>
+        <div class="guide-grid card-background">
+            <article class="guide-card">
+                <img src="https://t3.ftcdn.net/jpg/03/96/78/06/360_F_396780640_mO95sH5ITG2sD3RdOd7fh3olapEkupXW.jpg" alt="Portrait of Guide Ravi K.">
+                <h3>Ravi K. (Food Expert)</h3>
+                <p>Expertise: Cuisine, Markets, Local Tulu Culture. 5 years experience.</p>
+                <a href="contact.html?guide=Ravi" class="btn btn-secondary">Contact Ravi</a>
+            </article>
+            <article class="guide-card">
+                <img src="https://thumbs.dreamstime.com/b/middle-aged-asian-woman-7176011.jpg" alt="Portrait of Guide Priya S.">
+                <h3>Priya S. (Adventure)</h3>
+                <p>Expertise: Beaches, Day Trips, Water Sports. Certified local.</p>
+                <a href="contact.html?guide=Priya" class="btn btn-secondary">Contact Priya</a>
+            </article>
+             <article class="guide-card">
+                <img src="https://thumbs.dreamstime.com/b/handsome-middle-aged-mature-indian-businessman-26171651.jpg" alt="Portrait of Guide Deepak H.">
+                <h3>Deepak H. (History)</h3>
+                <p>Expertise: Temples, Heritage Sites, History of the Coastal belt.</p>
+                <a href="contact.html?guide=Deepak" class="btn btn-secondary">Contact Deepak</a>
+            </article>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Namma Kudla Travel Blog. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

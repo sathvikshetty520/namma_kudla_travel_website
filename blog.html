@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - All Colorful Stories from Kudla</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <h1 class="logo">Namma Kudla </h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+        </div>
+    </header>
+
+    <div class="blog-layout container">
+        <section class="main-posts">
+            <h2>Latest & Most Detailed Travel Stories</h2>
+            <div id="blog-posts-container">
+                <p>Loading the freshest, most colorful stories...</p>
+            </div>
+        </section>
+        
+        <aside class="sidebar card-background">
+            <h4>Filter & Search 🔎</h4>
+            <div class="filter-group">
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="Food">Local Cuisine</option>
+                    <option value="Destinations">Spots & Trips</option>
+                    <option value="Culture">History & Culture</option>
+                    <option value="Events">Festivals & Events</option>
+                </select>
+            </div>
+
+            <h4>Recent Adventures 🌅</h4>
+            <div id="sidebar-recent-posts">
+                <p>Loading recent posts...</p>
+            </div>
+            
+            <h4 style="margin-top: 30px;">Popular Tags 🏷</h4>
+            <div class="tag-cloud">
+                <span class="tag">#Mangalore</span>
+                <span class="tag">#Beach</span>
+                <span class="tag">#Foodie</span>
+                <span class="tag">#Culture</span>
+                <span class="tag">#Tulu</span>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Namma Kudla Travel Blog. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

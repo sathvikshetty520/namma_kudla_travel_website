@@ -1,0 +1,350 @@
+/* Base Styling & Typography */
+:root {
+    --primary-color: #e9f357; /* Vibrant Coral/Red */
+    --secondary-color: #2383f1; /* Deep Navy Blue */
+    --accent-color: #a8dadc; /* Light Aqua */
+    --text-color: #333;
+    --bg-color: #f1faee; /* Very light creamy background */
+    --card-bg: #ffffff;
+    --max-width: 1280px;
+    --shadow-depth: 0 10px 20px rgba(0, 0, 0, 0.15);
+    --shadow-shallow: 0 4px 6px rgba(0, 0, 0, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Dancing Script', cursive;
+    line-height: 1.6;
+    color: var(--text-color);
+    background: var(--bg-color);
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* Depth and Color Classes */
+.card-background {
+    background: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: var(--shadow-depth);
+    padding: 30px;
+    margin-bottom: 30px;
+}
+.content-section h3 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--secondary-color);
+    font-size: 2.5em;
+    position: relative;
+}
+.content-section h3::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--primary-color);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* Header & Navigation */
+.main-header {
+    background: linear-gradient(90deg, #000000, #4b4b4b);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 8px 0;
+
+   
+}
+.main-nav ul {
+  display: flex;              /* 🔥 Makes the list horizontal */
+  gap: 2rem;                  /* Adds space between items */
+  list-style: none;          /* Removes bullet points */
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 1.8em;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1;
+
+}
+
+.main-nav ul li a {
+    color: var(--accent-color);
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+.main-nav ul li a:hover, .main-nav ul li a.active {
+    color: white;
+     border-bottom: none ;
+
+}
+
+
+/* Hero Banner */
+.hero-banner {
+     background-image: url('https://tripandtravelblog.com/wp-content/uploads/2020/01/Tannirbavi-1.jpg'); /* 🔁 Replace with actual image link */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 120px 20px;
+  text-align: center;
+  position: relative;
+
+}
+
+.hero-banner h2 {
+    font-size: 3.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-banner .subtitle {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn {
+    padding: 12px 25px;
+    border-radius: 50px; /* Pill shape */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hero-banner .btn-primary {
+    background: #ff6f61; /* Coral */
+    box-shadow: 0 4px 10px rgba(255, 111, 97, 0.5);
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    box-shadow: 0 4px 10px rgba(230, 57, 70, 0.5);
+}
+
+.btn-secondary {
+    background: var(--secondary-color);
+    box-shadow: 0 4px 10px rgba(29, 53, 87, 0.5);
+}
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* Home Page Specifics (Significance Section) */
+.two-column-layout {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.info-text {
+    flex: 2;
+}
+.info-image {
+    flex: 1;
+    text-align: center;
+}
+.kudla-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-shallow);
+}
+.image-caption {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 10px;
+}
+
+/* Post Grid & Cards (Featured Posts) */
+.post-card {
+    background: var(--card-bg);
+    border-radius: 16px;
+    box-shadow: var(--shadow-shallow);
+    padding: 0;
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.3s;
+}
+.post-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-depth);
+}
+.post-card .post-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.post-card h4 {
+    padding: 15px;
+    color: var(--secondary-color);
+    font-size: 1.4em;
+    margin: 0;
+}
+.post-card p {
+    padding: 0 15px 15px;
+    font-size: 0.9em;
+}
+.post-card a.btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    border-radius: 0 0 12px 12px;
+    padding: 10px;
+}
+
+/* Blog Page Specifics */
+.blog-layout {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+    margin-bottom: 60px;
+}
+.main-posts {
+    flex: 3;
+}
+.sidebar {
+    flex: 1;
+    padding: 30px;
+}
+
+.blog-post-card { 
+    background: var(--card-bg); 
+    border-radius: 12px; 
+    box-shadow: var(--shadow-shallow); 
+    margin-bottom: 30px; 
+    padding: 25px; 
+}
+.blog-post-card img { 
+    width: 100%; 
+    height: 300px; 
+    object-fit: cover; 
+    margin-bottom: 20px; 
+    border-radius: 8px; 
+}
+
+.blog-post-card .tag { 
+    background: var(--accent-color); 
+    color: var(--secondary-color); 
+    font-weight: 600;
+    padding: 5px 12px; 
+    border-radius: 20px; 
+    font-size: 0.8em; 
+    margin-right: 8px; 
+    margin-top: 5px;
+    display: inline-block;
+    transition: background 0.3s;
+}
+.blog-post-card .tag:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+/* Sidebar Recent Posts */
+.sidebar-recent-post {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+.sidebar-recent-post img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 15px;
+}
+.sidebar-recent-post a {
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+.sidebar-recent-post small {
+    display: block;
+    color: #888;
+    font-size: 0.8em;
+}
+
+
+/* Newsletter CTA */
+.cta-section {
+    background: linear-gradient(135deg, #06d6a0, #00b4d8); 
+    color: white;
+    padding: 60px 20px;
+}
+.newsletter-form input[type="email"] {
+    padding: 12px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    width: 350px;
+    max-width: 70%;
+}
+.newsletter-form button {
+    padding: 12px 20px;
+    background: var(--secondary-color);
+    color: white;
+    border-radius: 0 5px 5px 0;
+}
+
+
+/* Footer */
+.main-footer {
+    background:   linear-gradient(90deg, #111111, #333333); 
+    color: white;
+    padding: 25px 0;
+}
+.social-links a {
+    color: var(--accent-color);
+}
+
+
+/* --- Responsive Design --- */
+@media (max-width: 992px) {
+    .blog-layout {
+        flex-direction: column;
+    }
+    .two-column-layout {
+        flex-direction: column;
+    }
+    .info-image, .info-text {
+        flex: none;
+        width: 100%;
+    }
+    .main-posts {
+        flex: none;
+    }
+    .sidebar {
+        flex: none;
+        margin-top: 30px;
+    }
+}
+@media (max-width: 576px) {
+    .hero-banner h2 {
+        font-size: 2.5em;
+    }
+    .newsletter-form {
+        flex-direction: column;
+        align-items: center;
+    }
+    .newsletter-form input[type="email"], .newsletter-form button {
+        width: 100%;
+        max-width: 350px;
+        border-radius: 5px !important;
+        margin-bottom: 10px;
+    }
+}
